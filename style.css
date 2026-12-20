@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #0b3d2e;
+  --color-gold: #c9961a;
+  --color-gold-dark: #a87c10;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}
